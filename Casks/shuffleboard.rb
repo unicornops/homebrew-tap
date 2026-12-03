@@ -1,6 +1,6 @@
 cask "shuffleboard" do
-  version "0.29.1"
-  sha256 "207bb7cc8f5ddb741404b598e73e16e0ee44d7d142af13cc393e57f94c4da521"
+  version "0.29.2"
+  sha256 "60ca33524818f5793c6749d25a743ed9985b242485cd92a41228a7974b695c01"
 
   url "https://github.com/unicornops/shuffleboard/releases/download/v#{version}/Shuffleboard-#{version}.dmg"
   name "Shuffleboard"
